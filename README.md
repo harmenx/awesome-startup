@@ -31,6 +31,7 @@ Tools for taking a startup from idea to launch and scale.
 
 - [Canva](https://www.canva.com) - Easy design for pitch decks, social posts, and more.
 - [Figma](https://www.figma.com) - Collaborative UI/UX design.
+- [Kite](https://kite.new) - Collaborative UI design canvas where your team and AI agents edit the same file over MCP.
 - [Envato Elements](https://elements.envato.com) - Stock assets, graphics, and templates.
 - [Adobe Creative Cloud](https://www.adobe.com/creativecloud.html) - Professional creative suite.
 
