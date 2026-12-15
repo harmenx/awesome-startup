@@ -48,6 +48,7 @@ Tools for taking a startup from idea to launch and scale.
 - [HubSpot](https://www.hubspot.com) - CRM, sales, and marketing automation.
 - [Mailchimp](https://mailchimp.com) - Email marketing for startups.
 - [ConvertKit](https://kit.com) - Email marketing for creators and startups.
+- [FairValid](https://fairvalid.com) - Checks supplied email lists before startup outreach through a web app or API, with uncertain results kept explicit.
 - [GetResponse](https://www.getresponse.com) - All-in-one marketing platform.
 - [Buffer](https://buffer.com) - Social media scheduling and analytics.
 - [Hotjar](https://www.hotjar.com) - Heatmaps and user behavior analytics.
