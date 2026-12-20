@@ -26,6 +26,7 @@ Tools for taking a startup from idea to launch and scale.
 - [Slack](https://slack.com) - Team communication and integrations.
 - [Zoom](https://www.zoom.com) - Video meetings and webinars.
 - [Miro](https://miro.com) - Collaborative whiteboarding.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Design & Prototyping
 
