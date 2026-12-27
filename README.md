@@ -50,6 +50,7 @@ Tools for taking a startup from idea to launch and scale.
 - [ConvertKit](https://kit.com) - Email marketing for creators and startups.
 - [GetResponse](https://www.getresponse.com) - All-in-one marketing platform.
 - [Buffer](https://buffer.com) - Social media scheduling and analytics.
+- [Sofia](https://www.sofia-post.com/en) - Draft social posts from photos and schedule them via WhatsApp.
 - [Hotjar](https://www.hotjar.com) - Heatmaps and user behavior analytics.
 
 ## Finance & Operations
