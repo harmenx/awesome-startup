@@ -58,6 +58,7 @@ Tools for taking a startup from idea to launch and scale.
 - [PayPal](https://www.paypal.com) - Global online payments.
 - [QuickBooks](https://quickbooks.intuit.com) - Accounting and bookkeeping.
 - [FreshBooks](https://www.freshbooks.com) - Cloud accounting and invoicing.
+- [QuickSinq](https://quicksinq.com/) - Review PayPal Business sales and fees before posting them separately to Wave Accounting.
 - [Gusto](https://gusto.com) - Payroll, benefits, and HR.
 - [Deel](https://www.deel.com) - Global payroll and compliance.
 
