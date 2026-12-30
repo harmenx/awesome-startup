@@ -21,6 +21,7 @@ Tools for taking a startup from idea to launch and scale.
 
 ## Productivity & Collaboration
 
+- [Altworthy](https://altworthy.com) - Compare the ownership, licenses and costs of alternatives to Big Tech tools.
 - [Notion](https://www.notion.com) - All-in-one workspace for docs, tasks, and wikis.
 - [ClickUp](https://clickup.com) - Project management with flexibility.
 - [Slack](https://slack.com) - Team communication and integrations.
