@@ -58,6 +58,7 @@ Tools for taking a startup from idea to launch and scale.
 - [PayPal](https://www.paypal.com) - Global online payments.
 - [QuickBooks](https://quickbooks.intuit.com) - Accounting and bookkeeping.
 - [FreshBooks](https://www.freshbooks.com) - Cloud accounting and invoicing.
+- [InvoiceVan Cleaning Estimate Template](https://invoicevan.com/cleaning-estimate-template) - Quote an initial deep clean separately from repeat visits and list optional room extras.
 - [Gusto](https://gusto.com) - Payroll, benefits, and HR.
 - [Deel](https://www.deel.com) - Global payroll and compliance.
 
