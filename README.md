@@ -51,6 +51,7 @@ Tools for taking a startup from idea to launch and scale.
 - [GetResponse](https://www.getresponse.com) - All-in-one marketing platform.
 - [Buffer](https://buffer.com) - Social media scheduling and analytics.
 - [Hotjar](https://www.hotjar.com) - Heatmaps and user behavior analytics.
+- [Leadsets](https://www.leadsets.ai/) - B2B data API and MCP server for finding and enriching prospects and verifying work emails.
 
 ## Finance & Operations
 
